@@ -22,7 +22,7 @@ Todo o conteúdo teórico (instalação, IDEs, variáveis, expressões, controle
 
 ## 💻 Exercícios resolvidos (`code-atividades/`)
 
-Resumo do que cada exercício pede e do que dá para aprender em Python ao resolvê-lo.
+Resumo do que cada exercício pede e do que dá para aprender em Python ao resolvê-lo. Execute os arquivos como teste para ver cada um funcionando na prática — a maioria pede valores pelo terminal (`input()`). Alguns códigos foram deixados propositalmente incompletos ou com pequenos erros, que fazem parte do aprendizado: identificá-los e corrigi-los é um exercício em si.
 
 ### Variáveis, tipos e operadores
 
@@ -33,6 +33,7 @@ Resumo do que cada exercício pede e do que dá para aprender em Python ao resol
 | [ex003.py](code-atividades/ex003.py) | Calcular antecessor, sucessor, dobro, triplo, raiz quadrada e média de números lidos do usuário. | `input()` com conversão (`int`), módulo `math`, f-strings, operadores aritméticos. |
 | [ex004.py](code-atividades/ex004.py) | Calcular a média ponderada de 4 notas bimestrais e classificar o aluno (aprovado, recuperação ou reprovado). | Média ponderada, `if/elif`, `round()`, formatação de texto colorido no terminal. |
 | [ex005.py](code-atividades/ex005.py) | Imprimir "Olá, Mundo!" com cor de fundo e texto no terminal. | Códigos de escape ANSI para cores no terminal. |
+| [ex039.py](code-atividades/ex039.py) | Ler o nome do usuário e exibir uma saudação, além de exibir uma idade armazenada em variável. | `input()`, f-strings para formatar a saída. |
 
 ### Estruturas de repetição (`for` / `while`)
 
@@ -78,6 +79,8 @@ Resumo do que cada exercício pede e do que dá para aprender em Python ao resol
 | [ex35.py](code-atividades/ex35.py) | Mostrar que alterar uma lista dentro de uma função altera a lista original. | Passagem de parâmetro por referência (tipos mutáveis). |
 | [ex41.py](code-atividades/ex41.py) | Criar uma função que recebe dois números e informa qual é o maior (ou se são iguais). | Função com múltiplos parâmetros e `if/elif/else` dentro da função. |
 | [ex46.py](code-atividades/ex46.py) | Simular um caixa eletrônico que só aceita notas de 10, 20 e 50 e "imprime" o resultado com pausas. | Função com validação de parâmetro e `return` antecipado, módulo `time` (`time.sleep`), algoritmo de troco com `for`. |
+| [ex044.py](code-atividades/ex044.py) | Criar uma função que valida se um número representa um mês (de 1 a 12). | Levantar exceções manualmente com `raise` e `ValueError`. |
+| [ex045.py](code-atividades/ex045.py) | Criar uma função dentro de outra função para somar dois valores. | Funções aninhadas (*nested functions*) e closures. |
 
 ### Bibliotecas
 
@@ -86,12 +89,14 @@ Resumo do que cada exercício pede e do que dá para aprender em Python ao resol
 | [ex36.py](code-atividades/ex36.py) | Exibir a data de hoje. | Biblioteca padrão `datetime`. |
 | [ex37.py](code-atividades/ex37.py) | Fazer uma requisição HTTP e exibir o código de status. | Biblioteca de terceiros `requests`, instalação via `pip`. |
 | [ex38.py](code-atividades/ex38.py) | Configurar o empacotamento de uma biblioteca própria. | `setuptools`, arquivo `setup.py`, estrutura básica para publicar um pacote. |
+| [ex042.py](code-atividades/ex042.py) / [ex043.py](code-atividades/ex043.py) | Calcular o fatorial de um número informado pelo usuário. | Biblioteca padrão `math` (`math.factorial`). |
 
 ### Arquivos e projeto com múltiplos módulos
 
 | Arquivo | O que pede | O que você aprende |
 | --- | --- | --- |
+| [ex040.py](code-atividades/ex040.py) | Ler o nome do usuário e exibir uma saudação (etapa preparatória para o exercício de leitura de arquivo a seguir). | `input()`, f-strings; serve de base para o exercício seguinte. |
 | [041.py](code-atividades/041.py) | Ler e exibir o conteúdo de outro arquivo Python. | Leitura de arquivos com `with open(...)`, gerenciador de contexto. |
 | [calcArea.py](code-atividades/calcArea.py) + [main.py](code-atividades/main.py) | Calcular a área de círculo, triângulo ou retângulo a partir de um menu. | Organização do código em múltiplos arquivos/módulos, `import` de módulo próprio, `try/except` para validar entrada, bloco `if __name__ == "__main__"`. |
 
-> Os arquivos `ex039.py`, `ex40.py`, `ex42.py` a `ex45.py` e `ex48.py` ainda estão vazios, reservados para exercícios futuros.
+> O arquivo `ex048.py` ainda está vazio, reservado para um exercício futuro.
