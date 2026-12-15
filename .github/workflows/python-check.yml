@@ -1,0 +1,22 @@
+name: Python Syntax Check
+
+on:
+  push:
+    branches: ["main", "ci/python-syntax-check"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  check-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile all Python files to check syntax
+        run: python -m compileall -q .
